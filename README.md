@@ -1,0 +1,2 @@
+# stronghold.links
+my games
