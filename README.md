@@ -1,2 +1,1 @@
-# stronghold.links
-my games
+#my first web side
